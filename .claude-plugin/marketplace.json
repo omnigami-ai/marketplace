@@ -1,0 +1,17 @@
+{
+  "name": "omnigami-ai",
+  "owner": { "name": "omnigami", "url": "https://omnigami.ai" },
+  "metadata": {
+    "description": "Find and install omnigami skills: launch films, websites, decks and images your agent makes from your product's real screens."
+  },
+  "plugins": [
+    {
+      "name": "omnigami",
+      "source": "./plugins/omnigami",
+      "description": "Ask which omnigami skill fits a job (launch film, product video, website, deck, images), then install it with the omnigami installer. Includes the omnigami skill finder MCP server.",
+      "homepage": "https://omnigami.ai/skills",
+      "category": "productivity",
+      "keywords": ["launch-video", "product-video", "motion-graphics", "website", "pitch-deck", "skills"]
+    }
+  ]
+}

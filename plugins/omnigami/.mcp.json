@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omnigami": {
+      "command": "npx",
+      "args": ["-y", "@omnigami-ai/mcp"]
+    }
+  }
+}
